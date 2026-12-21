@@ -3,11 +3,11 @@ package main
 import (
 	"os"
 
-	connector "github.com/aprx/plakar-integrations/openwrt"
+	"github.com/PlakarKorp/integration-sdk/server"
 
-	sdk "github.com/PlakarKorp/go-kloset-sdk"
+	connector "github.com/aprx/plakar-integrations/openwrt"
 )
 
 func main() {
-	sdk.EntrypointExporter(os.Args, connector.NewExporter)
+	server.EntrypointExporter(connector.NewExporter, os.Args)
 }
