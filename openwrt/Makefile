@@ -1,7 +1,7 @@
 GO=go
 PLAKAR=plakar
 
-VERSION=v1.1.0-beta.1
+VERSION=v1.1.0-rc.1
 
 all: build
 
